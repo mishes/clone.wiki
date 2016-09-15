@@ -1,1 +1,3 @@
-Welcome to the clone wiki!
+Welcome to the mishes clone wiki!
+mishes clione is a self initiated project engineered by fwangshak s. Mishwat a graduate of computer sci. from federal college of education pankshin to develop a system that is like a clone(systematically)of a human(intelligent)being.this is going to be AI based and ofthe pararllel systems architecture.extensive research is still in place to come about with the implementation of such a system ,haven studied its feasibility.
+contributions and views are welcomed from well meaning competent developers system engineers and programmers alike.more about this machine will be updated as the research develops.
